@@ -20,6 +20,10 @@ _Avoid_: Course, topic, project
 The learner's concrete real-world reason for learning something. Every teaching decision traces back to it. With the learner's confirmation it can shift, or expand once achieved (from playing one song on guitar to fingerstyle), and what was learned under the earlier Mission stays available to later Lessons.
 _Avoid_: Goal, objective
 
+**Mission proposal**:
+A new or changed Mission offered by the Teacher, which becomes the Mission only when the learner confirms it. It states whether the current Mission was achieved or shifted.
+_Avoid_: Mission suggestion, draft Mission
+
 **Lesson**:
 One short, self-contained piece of teaching on a single tightly-scoped thing, tied to the Mission and giving one tangible win.
 _Avoid_: Module, chapter, explainer
